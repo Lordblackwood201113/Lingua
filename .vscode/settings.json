@@ -3,5 +3,23 @@
     "source.fixAll": "explicit",
     "source.organizeImports": "explicit",
     "source.sortMembers": "explicit"
+  },
+
+  // Treat .css files as tailwindcss so the Tailwind IntelliSense extension
+  // owns validation/autocomplete and the built-in CSS linter stops flagging
+  // @theme / @utility / @apply as unknown at-rules.
+  "files.associations": {
+    "*.css": "tailwindcss"
+  },
+
+  // Belt-and-suspenders in case any file is still parsed as plain CSS.
+  "css.lint.unknownAtRules": "ignore",
+
+  // Point Tailwind IntelliSense at the v4 CSS-first config (NativeWind v5).
+  "tailwindCSS.experimental.configFile": "./global.css",
+
+  // Suggest class names inside string attributes (e.g. className="...").
+  "editor.quickSuggestions": {
+    "strings": "on"
   }
 }
