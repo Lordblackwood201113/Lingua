@@ -6,6 +6,13 @@ import { SafeAreaView } from "react-native-safe-area-context";
 
 import { images } from "@/constants/images";
 
+/**
+ * Render the onboarding screen with branding, headline, mascot with multilingual speech bubbles, and a "Get Started" call-to-action.
+ *
+ * The CTA navigates to the home route when pressed.
+ *
+ * @returns The React element representing the onboarding screen
+ */
 export default function Onboarding() {
   return (
     <SafeAreaView style={{ flex: 1, backgroundColor: "#FFFFFF" }}>
