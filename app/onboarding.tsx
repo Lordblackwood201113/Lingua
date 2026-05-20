@@ -88,7 +88,7 @@ export default function Onboarding() {
         {/* CTA button */}
         <TouchableOpacity
           activeOpacity={0.9}
-          onPress={() => router.push("/")}
+          onPress={() => router.push("/sign-up")}
           className="bg-lingua-purple rounded-2xl py-4 px-6 mb-6 flex-row items-center justify-center"
         >
           <Text
